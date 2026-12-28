@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="copilot" x1="27" y1="20" x2="99" y2="108" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#57C7D4"/>
+      <stop offset=".38" stop-color="#8872D6"/>
+      <stop offset=".68" stop-color="#D978A6"/>
+      <stop offset="1" stop-color="#F3B44D"/>
+    </linearGradient>
+  </defs>
+  <path d="M64 13 105 29v29c0 26-16 45-41 58C39 103 23 84 23 58V29l41-16Z" fill="url(#copilot)"/>
+  <path d="M64 34v31" stroke="#FFF" stroke-linecap="round" stroke-width="10"/>
+  <circle cx="64" cy="82" r="6" fill="#FFF"/>
+  <path d="m43 52 13 13 28-29" fill="none" stroke="#FFF" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".55" stroke-width="4"/>
+</svg>
